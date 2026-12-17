@@ -1,0 +1,20 @@
+Netflix Content Analytics – Interactive Dashboard
+
+Domain: Entertainment & Media Analytics
+
+Tool Used: Microsoft Power BI
+
+Project Description:
+
+Developed an interactive Power BI dashboard to analyze Netflix content data and explore trends in movies and TV shows. The project focuses on understanding content distribution, genre patterns, country-wise availability, and content trends to generate meaningful insights.
+
+Key Skills: Data Visualization, Data Analysis, Interactive Dashboard, Power BI
+Key Performance Indicators (KPIs):
+
+- Total Titles – Overall content available on Netflix.
+- Movies & TV Shows – Content distribution by type.
+- Genre Analysis – Distribution of content across different genres.
+- Country-wise Analysis – Content availability across countries.
+- Year-wise Trend – Growth of Netflix content over time.
+
+Objective: To understand Netflix's content library, identify popular content categories, and analyze content distribution and trends through interactive visualizations.
